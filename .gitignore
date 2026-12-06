@@ -1,0 +1,6 @@
+kit/
+*.tar.gz
+muse-usage.jsonl
+# mockup sketch script — design artifact, not part of the entry
+mockup_wireframe.py
+__pycache__/
